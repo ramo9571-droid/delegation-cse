@@ -6,7 +6,10 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Délégation CSE — Accès réservé</title>
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#16376B">
+<meta name="mobile-web-app-capable" content="yes">
 <style>
   *{box-sizing:border-box}
   body{margin:0;min-height:100svh;display:flex;align-items:center;justify-content:center;
@@ -35,6 +38,7 @@
     <div class="err" id="err"></div>
   </form>
 <script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){});}
 (function(){
   // Hash SHA-256 du mot de passe (jamais le mot de passe en clair)
   var EXPECTED='8029f2bdfaaefd03cdef194d8bfeae1c4d4628da5af6c26f4c666729d7fc1fed';
